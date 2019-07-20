@@ -22,4 +22,6 @@ gateway.recover_after_nodes: 4
 ```
 
 and run `bin/elasticsearch` to run nodes.
+
+
 Note: master node will be selected automatically.

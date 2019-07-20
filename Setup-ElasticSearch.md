@@ -1,3 +1,9 @@
+Before make sure:
+* your user is not root(you'll receive Exception)
+* java is installed and `JAVA_HOME` is set(don't use OpenJDK).
+* The `HOSTNAME` is set on servers(i used "master", "slave-1", "slave-2", "slave-3").
+
+
 We are using elasticsearch.
 We had some problem with version 7 so we used version 6.6.2
 for setting elastic up run bellow commands on all servers:
@@ -16,16 +22,4 @@ gateway.recover_after_nodes: 4
 ```
 
 and run `bin/elasticsearch` to run nodes.
-
-
-
-Note: do not run `bin/elasticsearch` with root user(you'll receive Exceptions).
-
-Note: make sure `JAVA_HOME` is set.
-
-Note: do not use OpenJDK
-
 Note: master node will be selected automatically.
-
-Note: check HOSTNAME of servers be set correctly.
-

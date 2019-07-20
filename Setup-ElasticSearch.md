@@ -17,8 +17,15 @@ gateway.recover_after_nodes: 4
 
 and run `bin/elasticsearch` to run nodes.
 
+
+
 Note: do not run `bin/elasticsearch` with root user(you'll receive Exceptions).
-Note: make sure JAVA_HOME is set.
+
+Note: make sure `JAVA_HOME` is set.
+
 Note: do not use OpenJDK
+
 Note: master node will be selected automatically.
+
 Note: check HOSTNAME of servers be set correctly.
+

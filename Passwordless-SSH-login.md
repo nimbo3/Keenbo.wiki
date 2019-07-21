@@ -42,7 +42,7 @@ Output
 **03. Copy the public key**
 
 ```
-$ ssh-copy-id remote_username@server_ip_address
+$ ssh-copy-id remote_username@server_ip_address -p server_port
 ```
 
 You will be prompted to enter the remote_username password:
@@ -55,7 +55,7 @@ remote_username@server_ip_address's password:
 **04. Login to your server using SSH keys**
 
 ```
-$ ssh remote_username@server_ip_address
+$ ssh remote_username@server_ip_address -p server_port
 ```
 
 If everything went well, you will be logged in immediately.

@@ -1,4 +1,4 @@
-# Prerequisites
+### Prerequisites
 
 First go to `/etc/hosts` and define your nodes like this.
 
@@ -10,13 +10,13 @@ First go to `/etc/hosts` and define your nodes like this.
 
 Install hadoop in all nodes like this documentation and make hbase directory in hadoop like this. `hadoop fs -mkdir /hbase`. Install zookeeper in at least master following [this link](https://github.com/nimbo3/Keenbo/wiki/Setup-Zookeeper-on-cluster).
 
-# Download
+### Download
 
 Download HBase from [this link](https://archive.apache.org/dist/hbase/1.2.4/hbase-1.2.4-bin.tar.gz) in master.
 
 Untar downloaded file and copy to '/var/local/hbase'.
 
-# Add to environment variables
+### Add to environment variables
 
 Edit the `~/.bashrc` file and add this lines.
 
@@ -27,7 +27,7 @@ export PATH=$PATH:$HBASE_HOME/bin
 
 Resource it. `source ~/.bashrc`
 
-# Configure
+### Configure
 
 Go to `conf` directory in `HBASE_HOME` and edit hbase-site.xml and add this lines in `<configuration>`.
 

@@ -47,7 +47,7 @@ $ sudo nano /etc/cloud/cloud.cfg
 
 Search for preserve_hostname and change the value from `false` to `true`.
 
-### Verify the change
+## Verify the change
 
 To verify that the hostname was successfully changed, once again use the `hostnamectl` command:
 

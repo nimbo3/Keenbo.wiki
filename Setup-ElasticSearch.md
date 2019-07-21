@@ -15,6 +15,15 @@ cd elasticsearch-6.6.2/
 ```
 put these lines in `elasticsearch.yml` (make sure the firewall is working well):
 ```
+node.name: ${HOSTNAME}
+cluster.name: Keenbo
+network.host: 0.0.0.0
+discovery.zen.ping.unicast.hosts: ["master", "slave-1", "slave-2", "slave-3"]
+discovery.zen.ping.unicast.hosts: ["IP_server1", "IP_server2", "slave-2", "slave-3"]
+gateway.recover_after_nodes: 4
+```
+
+
 
 # Run/Close Elasticsearch
 

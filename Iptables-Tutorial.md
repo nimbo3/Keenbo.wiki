@@ -31,7 +31,7 @@ For the scope of this iptables tutorial, we are going to work with one of the de
 
 ## **Step 1 – Installing  Iptables Linux Firewall**
 
-### **1\. Installing Iptables **
+### **1\. Installing Iptables**
 
 Iptables comes pre-installed in almost all of the Linux distributions.  But if you don't have it installed on Ubuntu/Debian system use: 
     
@@ -73,7 +73,7 @@ Here ** -A** stands for append. The chain refers to the chain we want to append 
 
 For more detailed info about Iptables command and its options, you can check [Iptables main page.][3]
 
-### **1\. Enabling traffic on localhost **
+### **1\. Enabling traffic on localhost**
 
 We want all communications between applications and databases on the server to continue as usual.
     
@@ -132,7 +132,7 @@ This command drops all incoming traffic other than the ports mentioned in the ab
     
     sudo iptables -L -v
 
-### **5\. Deleting rules **
+### **5\. Deleting rules**
 
 If you want to remove all rules and start with a clean slate you can use the flush command.
     

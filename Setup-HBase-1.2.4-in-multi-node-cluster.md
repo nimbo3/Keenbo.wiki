@@ -2,11 +2,11 @@
 
 First go to `/etc/hosts` and define your nodes like this.
 
-`192.168.1.1 master`
-
-`192.168.1.2 slave-1`
-
-`192.168.1.3 slave-2`
+```
+192.168.1.1 master
+192.168.1.2 slave-1
+192.168.1.3 slave-2
+```
 
 Install hadoop in all nodes like this documentation and make hbase directory in hadoop like this. `hadoop fs -mkdir /hbase`. Install zookeeper in at least master following this link.
 

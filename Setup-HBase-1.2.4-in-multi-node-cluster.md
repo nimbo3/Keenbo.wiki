@@ -4,9 +4,9 @@ First go to `/etc/hosts` and define your nodes like this.
 
 `192.1.1.2 slave-1`
 
-`192.1.1.3 slave-3`
+`192.1.1.3 slave-2`
 
-Install hadoop in all nodes like this documentation and make hbase directory in hadoop like this. `hadoop fs -mkdir /hbase`
+Install hadoop in all nodes like this documentation and make hbase directory in hadoop like this. `hadoop fs -mkdir /hbase`. Install zookeeper in at least master following this link.
 
 Download HBase from [this link](https://archive.apache.org/dist/hbase/1.2.4/hbase-1.2.4-bin.tar.gz) in master.
 
@@ -18,11 +18,34 @@ Untar downloaded file and copy to '/var/local/hbase'. Edit the `~/.bashrc` file 
 
 Resource it. `source ~/.bashrc`
 
-Go to `conf` directory in `HBASE_HOME` and edit hbase-site.xml and add this lines.
+Go to `conf` directory in `HBASE_HOME` and edit hbase-site.xml and add this lines in `<configuration>`.
 
 ```
 <property>
     <name>hbase.rootdir</name>
     <value>hdfs://master:9000/hbase
 </property>
+
+<property>
+    <name>hbase.cluster.distributed</name>
+    <value>true</value>
+</property>
+
+<property>
+    <name>hbase.zookeeper.quorum</name>
+    <value>master</value>
+</property>
 ```
+
+Then go to `hbase-env.sh` and do this. Change value of `JAVA_HOME` to your java home directory. Change `HBASE_MANAGES_ZK` to `false`. And if your ssh port is on a port different from 22 add this: `export HBASE_SSH_OPTS="-p 2222"`
+
+Edit the `regionservers` file and add your slaves like this:
+
+```
+slave-1
+slave-2
+```
+
+Propagate this changes in all slave servers with `scp` command. And then start hbase in `master` by `start-hbase.sh`.
+
+Good lock. :)

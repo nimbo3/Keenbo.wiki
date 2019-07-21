@@ -69,7 +69,7 @@ Defining a rule means appending it to the list (chain). Here's the Iptables comm
     
     sudo iptables -A  -i  -p  -s  --dport   -j 
 
-Here ** -A** stands for append. The chain refers to the chain we want to append our rules. The **interface** is the network interface on which you want to filter the traffic. The **protocol** refers to the networking protocol of packets you want to filter. You can also specify the **port,** **no of** the port on which you want to filter the traffic. 
+Here **-A** stands for append. The chain refers to the chain we want to append our rules. The **interface** is the network interface on which you want to filter the traffic. The **protocol** refers to the networking protocol of packets you want to filter. You can also specify the **port,** **no of** the port on which you want to filter the traffic. 
 
 For more detailed info about Iptables command and its options, you can check [Iptables main page.][3]
 

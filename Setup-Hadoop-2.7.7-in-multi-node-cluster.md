@@ -1,0 +1,102 @@
+### Prerequisites
+
+First go to `/etc/hosts` and define your nodes like this.
+
+```
+192.168.1.1 master
+192.168.1.2 slave-1
+192.168.1.3 slave-2
+```
+Install jdk version 1.8 in all nodes and add `JAVA_HOME` to environment variables. 
+
+### Download
+
+Then download hadoop from [this link](https://www-eu.apache.org/dist/hadoop/common/hadoop-2.7.7/hadoop-2.7.7.tar.gz).
+
+Untar downloaded file and copy to '/var/local/hadoop'.
+
+### Add to environment variables
+
+Edit the `~/.bashrc` file and add this lines.
+
+```bash
+export HADOOP=/var/local/hadoop
+export PATH=$PATH:$HADOOP_HOME/bin:$HADOOP_HOME/sbin
+export HDFS_NAMENODE_USER="root"
+export HDFS_DATANODE_USER="root"
+export HDFS_SECONDARYNAMENODE_USER="root"
+export YARN_RESOURCEMANAGER_USER="root"
+export YARN_NODEMANAGER_USER="root"
+```
+
+Resource it. `source ~/.bashrc`
+
+### Configure
+
+Go to `etc/hadoop` directory in `HADOOP_HOME` and edit following files and add this lines in `<configuration>`.
+
+Edit `core-site.xml` and add this lines
+
+```xml
+<property>
+   <name>fs.default.name</name>
+   <value>hdfs://master:9000</value>
+</property>
+```
+
+Edit `hdfs-site.xml` and add this lines
+
+```xml
+<property>
+    <name>dfs.namenode.name.dir</name>
+    <value>/home/hadoop/data/nameNode</value>
+</property>
+
+<property>
+     <name>dfs.datanode.data.dir</name>
+     <value>/home/hadoop/data/dataNode</value>
+</property>
+
+<property>
+      <name>dfs.replication</name>
+      <value>1</value>
+</property>
+```
+
+Rename `mapred-site.xml.templete` to `mapred-site.xml` and add this lines to it.
+
+```xml
+<property>
+     <name>mapreduce.framework.name</name>
+     <value>yarn</value>
+</property>
+```
+
+Edit `yarn-site.xml` and add this lines
+
+```xml
+<property>
+    <name>yarn.acl.enable</name>
+    <value>0</value>
+</property>
+
+<property>
+    <name>yarn.resourcemanager.hostname</name>
+    <value>node-master</value>
+</property>
+
+<property>
+    <name>yarn.nodemanager.aux-services</name>
+    <value>mapreduce_shuffle</value>
+</property>
+```
+
+Edit `slaves` file and add this lines
+```
+slave-1
+slave-2
+```
+
+Propagate all configurations on all servers with `scp` command.
+
+format hdfs with this command. `hdfs namenode -format`. And start hadoop in master by this command `start-all.sh`.

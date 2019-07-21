@@ -20,9 +20,10 @@ Untar downloaded file and copy to '/var/local/hbase'.
 
 Edit the `~/.bashrc` file and add this lines.
 
-`export HBASE_HOME=/var/local/hbase`
-
-`export PATH=$PATH:$HBASE_HOME/bin`
+```
+export HBASE_HOME=/var/local/hbase
+export PATH=$PATH:$HBASE_HOME/bin
+```
 
 Resource it. `source ~/.bashrc`
 

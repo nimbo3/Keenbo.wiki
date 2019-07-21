@@ -8,7 +8,7 @@ First go to `/etc/hosts` and define your nodes like this.
 192.168.1.3 slave-2
 ```
 
-Install hadoop in all nodes like this documentation and make hbase directory in hadoop like this. `hadoop fs -mkdir /hbase`. Install zookeeper in at least master following [this link](https://github.com/nimbo3/Keenbo/wiki/Setup-Zookeeper-on-cluster).
+Install hadoop in all nodes like [this documentation](https://github.com/nimbo3/Keenbo/wiki/Setup-Hadoop-2.7.7-in-multi-node-cluster) and make hbase directory in hadoop like this. `hadoop fs -mkdir /hbase`. Install zookeeper in at least master following [this link](https://github.com/nimbo3/Keenbo/wiki/Setup-Zookeeper-on-cluster).
 
 ### Download
 
@@ -20,7 +20,7 @@ Untar downloaded file and copy to '/var/local/hbase'.
 
 Edit the `~/.bashrc` file and add this lines.
 
-```
+```bash
 export HBASE_HOME=/var/local/hbase
 export PATH=$PATH:$HBASE_HOME/bin
 ```
@@ -31,7 +31,7 @@ Resource it. `source ~/.bashrc`
 
 Go to `conf` directory in `HBASE_HOME` and edit hbase-site.xml and add this lines in `<configuration>`.
 
-```
+```xml
 <property>
     <name>hbase.rootdir</name>
     <value>hdfs://master:9000/hbase</value>

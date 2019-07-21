@@ -48,7 +48,10 @@ Go to `conf` directory in `HBASE_HOME` and edit hbase-site.xml and add this line
 </property>
 ```
 
-Then go to `hbase-env.sh` and do this. Change value of `JAVA_HOME` to your java home directory. Change `HBASE_MANAGES_ZK` to `false`. And if your ssh is on a port different from 22 add this: `export HBASE_SSH_OPTS="-p 2222"`
+Then go to `hbase-env.sh` and do this. Change value of `JAVA_HOME` to your java home directory. Change `HBASE_MANAGES_ZK` to `false`. And if your ssh is on a port different from 22 add this: 
+```bash
+export HBASE_SSH_OPTS="-p 2222"
+```
 
 Edit the `regionservers` file and add your slaves like this:
 

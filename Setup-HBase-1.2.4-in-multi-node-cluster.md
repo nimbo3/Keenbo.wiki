@@ -34,7 +34,7 @@ Go to `conf` directory in `HBASE_HOME` and edit hbase-site.xml and add this line
 ```
 <property>
     <name>hbase.rootdir</name>
-    <value>hdfs://master:9000/hbase
+    <value>hdfs://master:9000/hbase</value>
 </property>
 
 <property>

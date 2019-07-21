@@ -94,7 +94,7 @@ Here **-A** option is used to append the rule to the **INPUT** chain, accept all
 
 ### **2\. Enabling connections on HTTP, SSH, and SSL port**
 
-We want our regular HTTP (port 80), https (port 443), ssh (port 22) connections to continue as usual. Enter the following commands to enable them. In the following commands, we have specified protocol with** -p** option and the corresponding port for each protocol with **–dport **(destination port) option. 
+We want our regular HTTP (port 80), https (port 443), ssh (port 22) connections to continue as usual. Enter the following commands to enable them. In the following commands, we have specified protocol with **-p** option and the corresponding port for each protocol with **–dport**(destination port) option. 
     
     
     sudo iptables -A INPUT -p tcp --dport 22 -j ACCEPT
@@ -105,7 +105,7 @@ Now all TCP protocol connections with specified ports will be accepted.
 
 ### 3\. Filtering packets based on source
 
-If you want to accept or reject packets based on the source IP address or the range of IP addresses you can specify it with **-s **option. For example to accept packets from address 192.168.1.3 –
+If you want to accept or reject packets based on the source IP address or the range of IP addresses you can specify it with **-s** option. For example to accept packets from address 192.168.1.3 –
     
     
     sudo iptables -A INPUT -s 192.168.1.3 -j ACCEPT

@@ -4,6 +4,7 @@ Before make sure:
 * The `HOSTNAME` is set on servers(i used "master", "slave-1", "slave-2", "slave-3").
 
 
+
 We are using elasticsearch.
 We had some problem with version 7 so we used version 6.6.2
 for setting elastic up run bellow commands on all servers:
@@ -17,7 +18,7 @@ put these lines in `elasticsearch.yml` (make sure the firewall is working well):
 node.name: ${HOSTNAME}
 cluster.name: Keenbo
 network.host: 0.0.0.0
-discovery.zen.ping.unicast.hosts: ["master", "slave-1", "slave-2", "slave-3"]
+discovery.zen.ping.unicast.hosts: ["IP_server1", "IP_server2", "slave-2", "slave-3"]
 gateway.recover_after_nodes: 4
 ```
 

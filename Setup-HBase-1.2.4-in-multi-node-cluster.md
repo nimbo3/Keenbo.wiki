@@ -8,7 +8,7 @@ First go to `/etc/hosts` and define your nodes like this.
 192.168.1.3 slave-2
 ```
 
-Install hadoop in all nodes like this documentation and make hbase directory in hadoop like this. `hadoop fs -mkdir /hbase`. Install zookeeper in at least master following this link.
+Install hadoop in all nodes like this documentation and make hbase directory in hadoop like this. `hadoop fs -mkdir /hbase`. Install zookeeper in at least master following [this link](https://github.com/nimbo3/Keenbo/wiki/Setup-Zookeeper-on-cluster).
 
 # Download
 

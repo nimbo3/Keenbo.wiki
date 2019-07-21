@@ -22,6 +22,7 @@ discovery.zen.ping.unicast.hosts: ["master", "slave-1", "slave-2", "slave-3"]
 discovery.zen.ping.unicast.hosts: ["IP_server1", "IP_server2", "slave-2", "slave-3"]
 gateway.recover_after_nodes: 4
 ```
+Note: master node will be selected automatically.
 
 
 
@@ -46,14 +47,3 @@ for closing ElasticSearch run:
 ```
 pkill -F /tmp/elasticsearch-pid
 ```
-node.name: ${HOSTNAME}
-cluster.name: Keenbo
-network.host: 0.0.0.0
-discovery.zen.ping.unicast.hosts: ["IP_server1", "IP_server2", "IP_server3", "IP_server4]
-gateway.recover_after_nodes: 4
-```
-
-and run `bin/elasticsearch` to run nodes.
-
-
-Note: master node will be selected automatically.

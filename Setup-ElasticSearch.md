@@ -15,6 +15,28 @@ cd elasticsearch-6.6.2/
 ```
 put these lines in `elasticsearch.yml` (make sure the firewall is working well):
 ```
+
+# Run/Close Elasticsearch
+
+
+Refrences:
+* [starting-elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/current/starting-elasticsearch.html#_running_as_a_daemon)
+* [stopping-elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/current/stopping-elasticsearch.html)
+
+
+Change working directory in ElasticSearch home.
+for starting ElasticSearch run following commands:
+```
+./bin/elasticsearch -p /tmp/elasticsearch-pid -d
+```
+* -d: means running as deamen.
+* -p: means save used PID on given file. it will be used for closing ElasticSearch.
+
+
+for closing ElasticSearch run:
+```
+pkill -F /tmp/elasticsearch-pid
+```
 node.name: ${HOSTNAME}
 cluster.name: Keenbo
 network.host: 0.0.0.0

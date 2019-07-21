@@ -1,4 +1,4 @@
-**1. Change the hostname using `hostnamectl`**
+**01. Change the hostname using `hostnamectl`**
 
 ```
 $ sudo hostnamectl set-hostname new_hostname
@@ -6,7 +6,7 @@ $ sudo hostnamectl set-hostname new_hostname
 
 The `hostnamectl` command does not produce output. On success, 0 is returned, a non-zero failure code otherwise.
 
-**2. Edit the `/etc/hosts` file**
+**02. Edit the `/etc/hosts` file**
 
 Open the `/etc/hosts` file and change the old hostname to the new one.
 
@@ -15,7 +15,7 @@ Open the `/etc/hosts` file and change the old hostname to the new one.
 127.0.0.1   new_hostname
 ```
 
-**3. Edit the `cloud.cfg` file**
+**03. Edit the `cloud.cfg` file**
 
 If the `cloud-init` package is installed you also need to edit the `cloud.cfg` file.
 

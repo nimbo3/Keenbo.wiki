@@ -7,6 +7,9 @@ First go to `/etc/hosts` and define your nodes like this.
 192.168.1.2 slave-1
 192.168.1.3 slave-2
 ```
+
+And make your ssh between servers password less like [this documentation](https://github.com/nimbo3/Keenbo/wiki/Passwordless-SSH-login)
+
 Install jdk version 1.8 in all nodes and add `JAVA_HOME` to environment variables. 
 
 ### Download

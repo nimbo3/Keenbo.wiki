@@ -76,3 +76,28 @@ for check the number of replicas run:
 ```
 GET search-engine/_settings
 ```
+
+# Make / Drop an index
+for drop an index run:
+```
+DELETE search-engine/
+```
+or 
+```
+curl -XDELETE localhost:9200/search-engine
+```
+and for creating an index run:
+```
+PUT search-engine
+{
+  
+}
+```
+or 
+```
+curl -XPUT "http://localhost:9200/search-engine" -H 'Content-Type: application/json' -d'
+{
+  
+}'
+```
+* Note: make sure the index be created before using `ElasticDAOImpl`

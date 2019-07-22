@@ -47,3 +47,32 @@ for closing ElasticSearch run:
 ```
 pkill -F /tmp/elasticsearch-pid
 ```
+
+
+# Replicas
+* [stackoverflow.com](https://stackoverflow.com/questions/30338235/elasticsearch-steps-to-add-replica)
+
+My index name is search-engine
+```
+curl -XPUT 'localhost:9200/search-engine/_settings' -d '
+{
+    "index" : {
+        "number_of_replicas" : 1
+    }
+}'
+```
+
+or run this command on kibana:
+```
+PUT search-engine/_settings
+{
+    "index" : {
+        "number_of_replicas" : 2
+    }
+}
+```
+
+for check the number of replicas run:
+```
+GET search-engine/_settings
+```

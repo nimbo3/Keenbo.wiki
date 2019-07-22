@@ -100,4 +100,4 @@ curl -XPUT "http://localhost:9200/search-engine" -H 'Content-Type: application/j
   
 }'
 ```
-* Note: make sure the index be created before using `ElasticDAOImpl`
+* **Note: make sure the index be created before using `ElasticDAOImpl`**

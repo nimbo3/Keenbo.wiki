@@ -59,10 +59,6 @@ To start Zookeeper, use this command:
 ```
 /opt/zookeeper/bin/zookeeper-server-start.sh
 ```
-If you want to bring it up as service, use this command:
-```
-/opt/zookeeper/bin/zookeeper-server-start.sh -daemon
-```
 Use `jps` command to know when it is started. It's process will be seen as `QuorumPeerMain` process.
 If it is failed to start, look at logs to understand what is problem. it's probably because of incorrect configuration.
 

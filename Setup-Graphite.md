@@ -13,4 +13,4 @@ cd docker-graphite-statsd/
 docker-compose up
 ```
 
-And the HTTP server will be run in port 80 and updates is receiving from port 2003
+And the HTTP server will be run in port 80 and updates will receiving from port 2003

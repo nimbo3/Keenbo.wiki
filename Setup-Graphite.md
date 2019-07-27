@@ -12,3 +12,5 @@ git clone https://github.com/graphite-project/docker-graphite-statsd.git
 cd docker-graphite-statsd/
 docker-compose up
 ```
+
+And the HTTP server will be run in port 80 and updates is receiving from port 2003

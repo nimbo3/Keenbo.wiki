@@ -57,7 +57,7 @@ server.3=slave-3:2888:3888 # or your host IP (use corresponding id)
 ## Start Zookeeper
 To start Zookeeper, use this command:  
 ```
-/opt/zookeeper/bin/zookeeper-server-start.sh
+/opt/zookeeper/bin/zkServer.sh start
 ```
 Use `jps` command to know when it is started. It's process will be seen as `QuorumPeerMain` process.
 If it is failed to start, look at logs to understand what is problem. it's probably because of incorrect configuration.
@@ -65,7 +65,7 @@ If it is failed to start, look at logs to understand what is problem. it's proba
 ## Restart Zookeeper
 To restart Zookeeper, you must stop it and after stopped successfully, start it again.
 ```
-/opt/zookeeper/bin/zookeeper-server-stop.sh
+/opt/zookeeper/bin/zkServer.sh stop
 ```
 Use `jps` command to know when it is stopped.
 

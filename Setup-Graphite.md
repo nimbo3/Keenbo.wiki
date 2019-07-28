@@ -10,7 +10,7 @@ and the run:
 ```
 git clone https://github.com/graphite-project/docker-graphite-statsd.git
 cd docker-graphite-statsd/
-docker-compose up --detach
+docker-compose up -d
 ```
 And the HTTP server will be run in port 80 and updates will receiving from port 2003
 

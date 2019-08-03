@@ -37,12 +37,3 @@ mvn test
 * Caffeine - Used to store requested urls to send request politely
 * Jackson - Used to serializing objects
 * Maven - Used to Dependency Management
-
-## Authors
-* **Amin Borjian** - [github](https://github.com/Borjianamin98)
-* **Danial Erfanian** - [github](https://github.com/DanialErfanian)
-* **Ehsan Karimi** - [github](https://github.com/karimiehsan90)
-* **MohammadReza Pakzadian** - [github](https://github.com/mrp-78)
-
-
-See also the list of [contributors](https://github.com/nimbo3/Keenbo/graphs/contributors) who participated in this project.

@@ -3,7 +3,7 @@ We will setup Kafka on cluster of 3 nodes. Kafka must be implemented in cluster 
 ## Prerequisites
 * Java 8 must be installed. `JAVA_HOME` must be set correctly.
 * Zookeeper must be installed. We suppose that default port of zookeeper (2181) was set. if you changed it, use appropriate port in Kafka configurations.
-* We assume that we have 4 clusters which theirs name is:`master`, `slave-1`, `slave-2`.
+* We assume that we have 3 clusters which theirs name is:`master`, `slave-1`, `slave-2`.
 
 ## Install Kafka
 First download [Kafka](https://www-eu.apache.org/dist/kafka/2.3.0/kafka_2.12-2.3.0.tgz) and extract it in a specific folder. Do this on all your nodes.

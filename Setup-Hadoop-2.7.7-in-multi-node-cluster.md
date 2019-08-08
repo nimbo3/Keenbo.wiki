@@ -18,7 +18,7 @@ Then download hadoop from [this link](https://www-eu.apache.org/dist/hadoop/comm
 
 Untar downloaded file and copy to `/var/local/hadoop`.
 
-### Add to environment variables
+### Environment Variables
 
 Edit the `~/.bashrc` file and add this lines.
 

@@ -15,7 +15,7 @@ tar -xvzf prometheus-2.11.1.linux-amd64.tar.gz
 This completes the installation of Prometheus server. Verify the installation by typing in:
 
 ```
-$ ./prometheus --version
+./prometheus --version
 ```
 
 You should see the following message on your screen:
@@ -33,13 +33,13 @@ Output:
 Use ```wget``` to download the latest build of Node Exporter which is available on GitHub. You can download it from [this link](https://github.com/prometheus/node_exporter/releases/download/v0.18.1/node_exporter-0.18.1.linux-amd64.tar.gz).
 
 ```
-$ wget https://github.com/prometheus/node_exporter/releases/download/v0.18.1/node_exporter-0.18.1.linux-amd64.tar.gz
+wget https://github.com/prometheus/node_exporter/releases/download/v0.18.1/node_exporter-0.18.1.linux-amd64.tar.gz
 ```
 
 You can now use the ```tar``` command to extract ```node_exporter-0.11.0.linux-amd64.tar.gz```.
 
 ```
-$ tar -xvzf node_exporter-0.11.0.linux-amd64.tar.gz
+tar -xvzf node_exporter-0.11.0.linux-amd64.tar.gz
 ```
 
 ## Running Node Exporter
@@ -47,7 +47,7 @@ $ tar -xvzf node_exporter-0.11.0.linux-amd64.tar.gz
 Start Node Exporter with this command:
 
 ```
-$ ./node_exporter
+./node_exporter
 ```
 
 After Node Exporter starts, use a browser to view its web interface available at ```http://your_server_ip:9100/metrics```. You should see a page with a lot of text:
@@ -66,7 +66,7 @@ go_gc_duration_seconds{quantile="0.5"} 0.00028122
 Before you start Prometheus, you must first create a configuration file for it called ```prometheus.yml```.
 
 ```
-$ nano ~/Prometheus/server/prometheus.yml
+nano ~/Prometheus/server/prometheus.yml
 ```
 
 Copy the following code into the file.
@@ -86,7 +86,7 @@ Save the file and exit.
 Start the Prometheus server with this command:
 
 ```
-$ ./prometheus > prometheus.log 2>&1
+./prometheus > prometheus.log 2>&1
 ```
 
 Note that you redirected the output of the Prometheus server to a file called ```prometheus.log```. You can view the last few lines of the file using the ```tail``` command:

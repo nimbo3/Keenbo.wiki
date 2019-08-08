@@ -23,7 +23,7 @@ Untar downloaded file and copy to `/var/local/hadoop`.
 Edit the `~/.bashrc` file and add this lines.
 
 ```bash
-export HADOOP=/var/local/hadoop
+export HADOOP_HOME=/var/local/hadoop
 export PATH=$PATH:$HADOOP_HOME/bin:$HADOOP_HOME/sbin
 export HDFS_NAMENODE_USER="root"
 export HDFS_DATANODE_USER="root"

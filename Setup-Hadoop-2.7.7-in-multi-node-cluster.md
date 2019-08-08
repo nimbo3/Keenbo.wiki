@@ -38,7 +38,7 @@ Resource it with command `source ~/.bashrc`
 
 Go to `etc/hadoop` directory in `HADOOP_HOME` and edit following files and add this lines in `<configuration>`.
 
-Edit `core-site.xml` and add this lines
+Edit `core-site.xml` and add this lines to configurations
 
 ```xml
 <property>
@@ -62,7 +62,7 @@ Edit `hdfs-site.xml` and add this lines
 
 <property>
       <name>dfs.replication</name>
-      <value>1</value>
+      <value>2</value> // besides original file, keep a copy
 </property>
 ```
 

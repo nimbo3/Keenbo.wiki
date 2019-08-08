@@ -94,7 +94,7 @@ Edit `yarn-site.xml` and add this lines
 </property>
 ```
 
-Edit `slaves` file and add this lines
+Edit `slaves` file as below:
 ```
 slave-1
 slave-2

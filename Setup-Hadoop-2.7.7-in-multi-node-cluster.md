@@ -16,7 +16,7 @@ Install jdk version 1.8 in all nodes and add `JAVA_HOME` to environment variable
 
 Then download hadoop from [this link](https://www-eu.apache.org/dist/hadoop/common/hadoop-2.7.7/hadoop-2.7.7.tar.gz).
 
-Untar downloaded file and copy to '/var/local/hadoop'.
+Untar downloaded file and copy to `/var/local/hadoop`.
 
 ### Add to environment variables
 

@@ -22,6 +22,8 @@ First of all, configure Kafka properties. There is a prepared configuration file
 broker.id = 0 # it must be unique between servers
 listeners = PLAINTEXT://0.0.0.0:9092
 advertised.listeners = PLAINTEXT://your-host-name:9092
+delete.topic.enable=true # delete a topic, automatically delete it from zookeeper
+log.retention.hours=72 # old messages will be deleted after 72 hours
 zookeeper.connect = master:2181 , slave-1:2181 , slave-2:2181 , slave-3:2181
 ```
 Do this configuration on all nodes of cluster.

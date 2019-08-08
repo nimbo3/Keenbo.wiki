@@ -1,11 +1,11 @@
-Before make sure:
-* your user is not root(you'll receive Exception)
+# Setup ElasticSearch on cluster
+
+## Prerequisites
+* _**Do not work with root**_ (you'll receive exception)
 * java is installed and `JAVA_HOME` is set(don't use OpenJDK).
 * The `HOSTNAME` is set on servers(i used "master", "slave-1", "slave-2", "slave-3"). it used for node name.
 
-
-
-We are using elasticsearch.
+## Install
 We had some problem with version 7 so we used version 6.6.2
 for setting elastic up run bellow commands on all servers:
 ```
@@ -24,12 +24,9 @@ gateway.recover_after_nodes: 4
 ```
 Note: master node will be selected automatically.
 
-
-
 # Run/Close Elasticsearch
 
-
-Refrences:
+References:
 * [starting-elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/current/starting-elasticsearch.html#_running_as_a_daemon)
 * [stopping-elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/current/stopping-elasticsearch.html)
 

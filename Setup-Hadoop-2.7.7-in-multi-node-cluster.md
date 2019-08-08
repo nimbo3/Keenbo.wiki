@@ -100,12 +100,21 @@ slave-1
 slave-2
 ```
 
-Edit `hadoop-env.sh` and set Java path explicitly and change your ssh port if needed:  
+Edit `hadoop-env.sh` and set Java path explicitly.
 ```
 export JAVA_HOME=/var/local/jdk
-export HADOOP_SSH_OPTS="-p 2222"
+``` 
+
+If you want to change your default ssh port:  
+```
+export HADOOP_SSH_OPTS="-p <your custom port>"
 ``` 
 
 Propagate all configurations on all servers with `scp` command.
 
-format hdfs with this command. `hdfs namenode -format`. And start hadoop in master by this command `start-all.sh`.
+### Start Hadoop
+For the first time, format HDFS with below command:
+```
+hdfs namenode -format
+```
+After that, start hadoop in master node by this command `start-all.sh`.

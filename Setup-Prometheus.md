@@ -22,8 +22,8 @@ You should see the following message on your screen:
 
 ```
 Output:
-  prometheus, version 0.15.1 (branch: master, revision: 64349aa)
-  build user:       mrp@mrp-P553UJ
+prometheus, version 2.11.1 (branch: HEAD, revision: e5b22494857deca4b806f74f6e3a6ee30c251763)
+  build user:       root@d94406f2bb6f
   build date:       20190710-13:51:17
   go version:       go1.12.7
 ```

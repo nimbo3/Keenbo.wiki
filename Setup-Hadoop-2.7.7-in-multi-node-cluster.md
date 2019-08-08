@@ -52,12 +52,12 @@ Edit `hdfs-site.xml` and add this lines
 ```xml
 <property>
     <name>dfs.namenode.name.dir</name>
-    <value>/home/hadoop/data/nameNode</value>
+    <value>/var/local/hadoop/data/nameNode</value>
 </property>
 
 <property>
      <name>dfs.datanode.data.dir</name>
-     <value>/home/hadoop/data/dataNode</value>
+     <value>/var/local/hadoop/data/dataNode</value>
 </property>
 
 <property>
@@ -85,7 +85,7 @@ Edit `yarn-site.xml` and add this lines
 
 <property>
     <name>yarn.resourcemanager.hostname</name>
-    <value>node-master</value>
+    <value>master</value>
 </property>
 
 <property>

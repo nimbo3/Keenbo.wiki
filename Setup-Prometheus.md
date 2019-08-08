@@ -3,13 +3,13 @@
 Use ```wget``` to download the latest build of the Prometheus server and time-series database from GitHub. You can download it from [this link](https://github.com/prometheus/prometheus/releases/download/v2.11.1/prometheus-2.11.1.linux-amd64.tar.gz).
 
 ```
-$ wget https://github.com/prometheus/prometheus/releases/download/v2.11.1/prometheus-2.11.1.linux-amd64.tar.gz
+wget https://github.com/prometheus/prometheus/releases/download/v2.11.1/prometheus-2.11.1.linux-amd64.tar.gz
 ```
 
-Use ```tar``` to extract ```prometheus-0.15.1.linux-amd64.tar.gz```.
+Use ```tar``` to extract ```prometheus-2.11.1.linux-amd64.tar.gz```.
 
 ```
-$ tar -xvzf prometheus-0.15.1.linux-amd64.tar.gz
+tar -xvzf prometheus-2.11.1.linux-amd64.tar.gz
 ```
 
 This completes the installation of Prometheus server. Verify the installation by typing in:

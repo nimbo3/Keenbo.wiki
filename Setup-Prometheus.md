@@ -15,7 +15,7 @@ $ tar -xvzf prometheus-0.15.1.linux-amd64.tar.gz
 This completes the installation of Prometheus server. Verify the installation by typing in:
 
 ```
-$ /prometheus -version
+$ ./prometheus --version
 ```
 
 You should see the following message on your screen:

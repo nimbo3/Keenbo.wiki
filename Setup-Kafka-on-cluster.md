@@ -29,7 +29,7 @@ Do this configuration on all nodes of cluster.
 ## Enable JMX Of Kafka
 For activating status of Kafka, edit `/opt/kafka/bin/kafka-run-class.sh` file and change this line of code:  
 ```
-KAFKA_JMX_OPTS="-Dcom.sun.management.jmxremote=true -Dcom.sun.management.jmxremote.authenticate=false  -Dcom.sun.management.jmxremote.ssl=false -Djava.rmi.server.hostname=5.9.147.141 -Djava.net.preferIPv4Stack=true"
+KAFKA_JMX_OPTS="-Dcom.sun.management.jmxremote=true -Dcom.sun.management.jmxremote.authenticate=false  -Dcom.sun.management.jmxremote.ssl=false -Djava.rmi.server.hostname=master -Djava.net.preferIPv4Stack=true"
 ```
 then export JMX port inside `opt/kafka/bin/kafka-server-start.sh` before last line:   
 ```

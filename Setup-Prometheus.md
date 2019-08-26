@@ -73,10 +73,51 @@ Copy the following code into the file.
 
 ```
 scrape_configs:
-  - job_name: "node"
+  # The job name is added as a label `job=<job_name>` to any timeseries scraped from this config.
+  - job_name: 'node'
     scrape_interval: "15s"
-    target_groups:
-    - targets: ['localhost:9100']
+    static_configs:
+    - targets: ['master:9100', 'slave-1:9100', 'slave-2:9100', 'slave-3:9100']
+  - job_name: 'crawler'
+    scrape_interval: "15s"
+    static_configs:
+    - targets: ['master:9101', 'slave-1:9101', 'slave-2:9101', 'slave-3:9101']
+  - job_name: 'collector'
+    scrape_interval: "15s"
+    static_configs:   
+    - targets: ['master:9107', 'slave-1:9107', 'slave-2:9107', 'slave-3:9107']
+  - job_name: 'hbase'
+    scrape_interval: "15s"
+    static_configs:
+    - targets: ['master:9500', 'master:9501', 'master:9502', 'master:9503']
+  - job_name: 'kafka'
+    scrape_interval: "15s"
+    static_configs:
+    - targets: ['master:9308']
+  - job_name: 'zookeeper'
+    scrape_interval: "15s"
+    static_configs:
+    - targets: ['slave-1:9103', 'slave-2:9103', 'slave-3:9103']
+  - job_name: 'redis'
+    scrape_interval: "15s"
+    static_configs:
+    - targets: ['master:9104', 'slave-1:9104', 'slave-2:9104', 'slave-3:9104']
+  - job_name: 'elasticsearch'
+    scrape_interval: "15s"
+    static_configs:
+    - targets: ['master:9105']
+  - job_name: 'hadoop'
+    scrape_interval: "15s"
+    static_configs:
+    - targets: ['master:9106']
+  - job_name: 'page-collector'
+    scrape_interval: "15s"
+    static_configs:
+    - targets: ['master:9107']
+  - job_name: 'shuffler'
+    scrape_interval: "15s"
+    static_configs:
+    - targets: ['master:9108', 'slave-1:9108', 'slave-2:9108', 'slave-3:9108']
 ```
 
 You could name your job anything you want, but calling it "node" allows you to use the default console templates of Node Exporter.

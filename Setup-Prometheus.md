@@ -97,11 +97,11 @@ scrape_configs:
   - job_name: 'zookeeper'
     scrape_interval: "15s"
     static_configs:
-    - targets: ['slave-1:9103', 'slave-2:9103', 'slave-3:9103']
+    - targets: ['slave-1:9103']
   - job_name: 'redis'
     scrape_interval: "15s"
     static_configs:
-    - targets: ['master:9104', 'slave-1:9104', 'slave-2:9104', 'slave-3:9104']
+    - targets: ['slave-1:9104', 'slave-2:9104', 'slave-3:9104']
   - job_name: 'elasticsearch'
     scrape_interval: "15s"
     static_configs:

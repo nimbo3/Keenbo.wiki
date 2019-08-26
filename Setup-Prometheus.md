@@ -89,7 +89,7 @@ scrape_configs:
   - job_name: 'hbase'
     scrape_interval: "15s"
     static_configs:
-    - targets: ['master:9500', 'master:9501', 'master:9502', 'master:9503']
+    - targets: ['master:9500']
   - job_name: 'kafka'
     scrape_interval: "15s"
     static_configs:

@@ -151,3 +151,58 @@ To make sure that Prometheus is scraping data from Node Exporter, click on the *
 Prometheus has console templates that let you view graphs of a few commonly used metrics. These console template are accessible only if you set the value of job_name to node in Prometheus's configuration.
 
 Visit ```http://your_server_ip:9090/consoles/node.html``` to access the Node Console and click on your server, ```localhost:9100```, to view its metrics:
+
+# AlertManager
+
+run:
+```
+rm alertmanager-0.18.0.linux-amd64.tar.gz 
+tar xf alertmanager-0.18.0.linux-amd64.tar.gz 
+wget https://github.com/prometheus/alertmanager/releases/download/v0.18.0/alertmanager-0.18.0.linux-amd64.tar.gz
+```
+
+config:
+```
+global:
+  resolve_timeout: 5m
+
+route:
+  group_by: ['alertname']
+  group_wait: 10s
+  group_interval: 10s
+  repeat_interval: 1h
+  receiver: 'web.hook'
+receivers:
+- name: 'web.hook'
+  webhook_configs:
+  - url: 'http://127.0.0.1:4567/alert'
+inhibit_rules:
+  - source_match:
+      severity: 'critical'
+    target_match:
+      severity: 'warning'
+    equal: ['alertname', 'dev', 'instance']
+```
+
+edit configs of `prometheus`:
+
+```
+alerting:
+  alertmanagers:
+  - static_configs:
+    - targets:
+      - alertmanager:9093 # add alertmanager to /etc/hosts or use localhost :)
+rule_files:
+  - "rules/*.yml"
+```
+edit `rules/HbaseDeadRegion.yml` :
+```
+groups:
+- name: HBase Dead Region
+  rules:
+  - alert: HBaseDeadRegion
+    expr: Hadoop_HBase_numDeadRegionServers == 0
+    for: 1m
+```
+
+and run `killall -HUP prometheus` to reload prometheus configs.
